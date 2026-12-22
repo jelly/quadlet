@@ -1,0 +1,5 @@
+[Unit]
+Description=Vaultwarden Data Volume
+
+[Volume]
+Label=app=vaultwarden
